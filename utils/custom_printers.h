@@ -11,7 +11,7 @@
 
 #include <abii/libabii.h>
 
-#include "hooks/stdint.h"
+#include "../hooks/stdint.h"
 
 #define CUSTOM_PRINT_PREFIX \
 std::stringstream ss; \
