@@ -1,0 +1,8 @@
+//
+// Created by Trent Tanchin on 11/14/26.
+//
+
+#ifndef ABII_C_LOGGING_PLUGIN_IPC_PERM_H
+#define ABII_C_LOGGING_PLUGIN_IPC_PERM_H
+
+#endif //ABII_C_LOGGING_PLUGIN_IPC_PERM_H

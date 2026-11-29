@@ -1,7 +1,7 @@
 include(FetchContent)
 
 try_run(runresult compileresult
-        SOURCES ${CMAKE_SOURCE_DIR}/cmake/glibc_version.cpp
+        SOURCES ${CMAKE_SOURCE_DIR}/cmake/glibc_version.cxx
         RUN_OUTPUT_STDOUT_VARIABLE GLIBC_VERSION
         )
 
