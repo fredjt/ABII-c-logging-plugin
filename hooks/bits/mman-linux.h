@@ -52,7 +52,7 @@ const defines_map<unsigned> bits_mman_linux_map_huge_size = {
     {MAP_HUGE_16GB, "MAP_HUGE_16GB"}
 };
 
-const defines_map<unsigned> bits_mman_linux_ms_flags = {
+const defines_map bits_mman_linux_ms_flags = {
     {MS_ASYNC, "MS_ASYNC"},
     {MS_SYNC, "MS_SYNC"},
     {MS_INVALIDATE, "MS_INVALIDATE"}
