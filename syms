@@ -70,6 +70,16 @@ __inet_pton_chk
 process_madvise
 process_mrelease
 
+// bits/mman-shared.h
+memfd_create
+mlock2
+pkey_alloc
+pkey_set
+pkey_get
+pkey_free
+pkey_mprotect
+mseal
+
 // bits/time.h
 clock_adjtime
 
