@@ -80,6 +80,10 @@ pkey_free
 pkey_mprotect
 mseal
 
+// bits/mqueue2.h
+mq_open
+__mq_open_2
+
 // bits/time.h
 clock_adjtime
 
