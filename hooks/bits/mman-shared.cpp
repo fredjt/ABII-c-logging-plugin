@@ -4,8 +4,6 @@
 
 #include "mman-shared.h"
 
-#include <abii/libabii.h>
-
 #include "mman-linux.h"
 
 namespace abii
